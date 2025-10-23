@@ -1,0 +1,149 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+
+header {
+  background-color: #111;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  border-bottom: 2px solid red;
+}
+
+h1 span {
+  color: red;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+nav a:hover, .ativo {
+  color: red;
+}
+
+.filmes-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.tabela-filmes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.filme {
+  background: #111;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 0 10px red;
+}
+
+.filme img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.filme h3 {
+  margin: 10px 0;
+}
+
+.filme a {
+  background: red;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.filme a:hover {
+  background: darkred;
+}
+
+/* LOGIN */
+.login-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: radial-gradient(circle, #111 0%, #000 100%);
+}
+
+.login-container {
+  background: #111;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 15px red;
+}
+
+.login-container h1 {
+  margin-bottom: 20px;
+}
+
+.login-container input {
+  display: block;
+  margin: 10px auto;
+  width: 80%;
+  padding: 10px;
+  border: 1px solid red;
+  background: #000;
+  color: #fff;
+  border-radius: 5px;
+}
+
+.login-container button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 10px 30px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background: darkred;
+}
+
+/* CONTATO */
+.contato-container {
+  text-align: center;
+  padding: 40px;
+}
+
+.contato-container form {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.contato-container input,
+.contato-container textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  background: #111;
+  border: 1px solid red;
+  color: #fff;
+  border-radius: 5px;
+}
+
+.contato-container button {
+  background: red;
+  border: none;
+  padding: 10px 30px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contato-container button:hover {
+  background: darkred;
+}
